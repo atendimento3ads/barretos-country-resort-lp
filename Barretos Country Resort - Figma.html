@@ -1,6 +1,22 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-5SDD59DJ');</script>
+<!-- End Google Tag Manager -->
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SBSLQ93ZJZ"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+
+gtag('config', 'G-SBSLQ93ZJZ');
+</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Barretos Country Resort — Fazendinha, piscina e família no mesmo lugar</title>
@@ -236,7 +252,6 @@ section{padding:96px var(--gutter);background:#fff;color:var(--ink)}
 .lead-field input{font:inherit;font-size:15px;padding:14px 16px;border-radius:10px;border:1px solid var(--line-cream);background:#fff;color:var(--ink)}
 .lead-field input:focus{outline:2px solid var(--orange);outline-offset:1px}
 .lead-submit{justify-content:center;width:100%;margin-top:4px}
-.lead-success{background:var(--orange-soft);color:var(--navy);border-radius:12px;padding:16px 18px;font-weight:600}
 
 /* ── BOTÃO FLUTUANTE WHATSAPP + MODAL DE COLETA ─────────────── */
 .wa-float{position:fixed;right:24px;bottom:24px;z-index:60;display:inline-flex;align-items:center;gap:10px;background:var(--wa-green);color:#fff;border-radius:999px;padding:14px 18px;box-shadow:0 12px 24px rgba(0,0,0,0.22);font-weight:700;font-size:14px;transition:transform .15s ease}
@@ -292,6 +307,10 @@ section{padding:96px var(--gutter);background:#fff;color:var(--ink)}
 </style>
 </head>
 <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5SDD59DJ"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
 
 <!-- ───────── TOPBAR ───────── -->
 <header class="topbar" data-screen-label="Top Bar">
@@ -536,7 +555,6 @@ section{padding:96px var(--gutter);background:#fff;color:var(--ink)}
         </div>
         <button type="submit" class="cta cta-orange lead-submit">Quero receber valores e disponibilidade <span class="cta-arrow">→</span></button>
       </form>
-      <p id="lead-success" class="lead-success" hidden>Recebemos seus dados! Nossa equipe entrará em contato em breve. 🎉</p>
     </div>
   </div>
   </div>
@@ -619,13 +637,11 @@ section{padding:96px var(--gutter);background:#fff;color:var(--ink)}
   // TODO: conectar a um backend/endpoint real (ex.: fetch para uma API própria,
   // Google Sheets, CRM etc.) para efetivamente receber e armazenar os leads.
   var leadForm = document.getElementById('lead-form');
-  var leadSuccess = document.getElementById('lead-success');
   if (leadForm) {
     leadForm.addEventListener('submit', function (e) {
       e.preventDefault();
       if (!leadForm.checkValidity()) { leadForm.reportValidity(); return; }
-      leadForm.hidden = true;
-      leadSuccess.hidden = false;
+      window.location.href = 'obrigado/';
     });
   }
 
